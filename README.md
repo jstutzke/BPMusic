@@ -1,4 +1,4 @@
-# BPMusic (Android)
+# BPMusic (Android) HCI TA06 and TA07 Assignment
 
 Jetpack Compose + Material 3 version of the BPMusic Figma design. It has all 11 frames, linked with Navigation Compose.
 
